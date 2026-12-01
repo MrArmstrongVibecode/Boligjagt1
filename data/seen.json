@@ -354,6 +354,16 @@
     "title": "Ryesgade 57, 4. sal",
     "url": "https://cityapartment.dk/cityapartments/ryesgade-57-4-sal/"
   },
+  "cityapartment:39382": {
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "notified": false,
+    "rent": 21800,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Gammel Jernbanevej 1, 3. Th.",
+    "url": "https://cityapartment.dk/cityapartments/gammel-jernbanevej-1-3-th/"
+  },
   "kereby:27113": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-24",
