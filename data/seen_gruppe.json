@@ -313,6 +313,16 @@
     "title": "Gammel Jernbanevej 1, 3. Th.",
     "url": "https://cityapartment.dk/cityapartments/gammel-jernbanevej-1-3-th/"
   },
+  "cityapartment:39400": {
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "notified": false,
+    "rent": 10400,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Rådvadsvej 18, 2. th.",
+    "url": "https://cityapartment.dk/cityapartments/radvadsvej-18-2-th/"
+  },
   "kereby:27113": {
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-24",
