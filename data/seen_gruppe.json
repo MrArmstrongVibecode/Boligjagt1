@@ -656,5 +656,15 @@
     "status": "ledig",
     "title": "Dantes Plads 4, 4. th, 1556 København V",
     "url": "https://kereby.dk/bolig/dantes-plads-4-4-th-1556-kobenhavn-v/"
+  },
+  "kereby:28813": {
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "notified": false,
+    "rent": 24938,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Sortedam Dossering 45, 5. tv, 2200 København N",
+    "url": "https://kereby.dk/bolig/sortedam-dossering-45-5-tv-2200-kobenhavn-n/"
   }
 }
