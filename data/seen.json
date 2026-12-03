@@ -374,6 +374,16 @@
     "title": "Rådvadsvej 18, 2. th.",
     "url": "https://cityapartment.dk/cityapartments/radvadsvej-18-2-th/"
   },
+  "cityapartment:39419": {
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "notified": false,
+    "rent": 13300,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Kildevej 14, St. Tv.",
+    "url": "https://cityapartment.dk/cityapartments/kildevej-14-st-tv/"
+  },
   "kereby:27113": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-24",
