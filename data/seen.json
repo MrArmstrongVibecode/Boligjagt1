@@ -695,9 +695,9 @@
     "notified": false,
     "rent": 26227,
     "reserved_notified": false,
-    "status": "ledig",
+    "status": "reserveret",
     "title": "Jagtvej 183, 1. tv, 2100 København Ø",
-    "url": "https://kereby.dk/bolig/jagtvej-183-1-tv-2100-kobenhavn/"
+    "url": "https://kereby.dk/bolig/"
   },
   "kereby:28666": {
     "first_seen": "2026-11-18",
