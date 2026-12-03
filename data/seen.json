@@ -715,7 +715,7 @@
     "notified": false,
     "rent": 22050,
     "reserved_notified": false,
-    "status": "reserveret",
+    "status": "udlejet",
     "title": "Drogdensgade 4, 5., 2300 København S",
     "url": "https://kereby.dk/bolig/"
   },
@@ -745,7 +745,7 @@
     "notified": false,
     "rent": 16456,
     "reserved_notified": false,
-    "status": "reserveret",
+    "status": "udlejet",
     "title": "Nørrebrogade 28, 3., 2200 København N",
     "url": "https://kereby.dk/bolig/"
   },
