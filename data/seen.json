@@ -384,6 +384,16 @@
     "title": "Kildevej 14, St. Tv.",
     "url": "https://cityapartment.dk/cityapartments/kildevej-14-st-tv/"
   },
+  "cityapartment:39446": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "notified": true,
+    "rent": 13000,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Finsensvej 37C, 5. sal",
+    "url": "https://cityapartment.dk/cityapartments/finsensvej-37c-5-sal-2/"
+  },
   "kereby:27113": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-24",
