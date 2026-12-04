@@ -768,5 +768,15 @@
     "status": "ledig",
     "title": "Sortedam Dossering 45, 5. tv, 2200 København N",
     "url": "https://kereby.dk/bolig/sortedam-dossering-45-5-tv-2200-kobenhavn-n/"
+  },
+  "kereby:28827": {
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "notified": false,
+    "rent": 15721,
+    "reserved_notified": true,
+    "status": "udlejet",
+    "title": "Bjelkes Allé 18, 5., 2200 København N",
+    "url": "https://kereby.dk/bolig/"
   }
 }
