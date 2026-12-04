@@ -772,11 +772,11 @@
   "kereby:28827": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04",
-    "notified": false,
+    "notified": true,
     "rent": 15721,
     "reserved_notified": true,
-    "status": "udlejet",
+    "status": "ledig",
     "title": "Bjelkes Allé 18, 5., 2200 København N",
-    "url": "https://kereby.dk/bolig/"
+    "url": "https://kereby.dk/bolig/bjelkes-alle-18-5-2200-kobenhavn-n/"
   }
 }
