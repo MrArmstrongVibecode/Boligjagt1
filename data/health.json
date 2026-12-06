@@ -1,10 +1,14 @@
 {
   "cityapartment": {
     "alerted": false,
-    "failures": 0
+    "error": "Netværksfejl mod https://cityapartment.dk/all-properties/: ConnectTimeout",
+    "failures": 1,
+    "since": "2026-12-06T07:47+00:00"
   },
   "kereby": {
     "alerted": false,
-    "failures": 0
+    "error": "Netværksfejl mod https://kereby.dk/bolig/: ConnectTimeout",
+    "failures": 1,
+    "since": "2026-12-06T07:47+00:00"
   }
 }
