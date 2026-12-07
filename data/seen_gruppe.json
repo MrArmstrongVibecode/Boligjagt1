@@ -333,6 +333,16 @@
     "title": "Kildevej 14, St. Tv.",
     "url": "https://cityapartment.dk/cityapartments/kildevej-14-st-tv/"
   },
+  "cityapartment:39434": {
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "notified": false,
+    "rent": 17200,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "J.M. Thieles Vej 16, 3. Th.",
+    "url": "https://cityapartment.dk/cityapartments/j-m-thieles-vej-16-3-th-2/"
+  },
   "cityapartment:39446": {
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-07",
