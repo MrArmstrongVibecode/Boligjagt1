@@ -6,7 +6,7 @@
   "kereby": {
     "alerted": true,
     "error": "Netværksfejl mod https://kereby.dk/bolig/: ReadTimeout",
-    "failures": 2,
+    "failures": 3,
     "since": "2026-12-07T13:33+00:00"
   }
 }
