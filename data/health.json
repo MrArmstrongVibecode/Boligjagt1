@@ -4,9 +4,9 @@
     "failures": 0
   },
   "kereby": {
-    "alerted": false,
+    "alerted": true,
     "error": "Netværksfejl mod https://kereby.dk/bolig/: ReadTimeout",
-    "failures": 1,
+    "failures": 2,
     "since": "2026-12-07T13:33+00:00"
   }
 }
