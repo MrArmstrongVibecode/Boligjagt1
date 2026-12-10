@@ -736,5 +736,15 @@
     "status": "ledig",
     "title": "Strandboulevarden 61, 5. th, 2100 København Ø",
     "url": "https://kereby.dk/bolig/strandboulevarden-61-5-th-2100-kobenhavn/"
+  },
+  "kereby:28902": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "notified": false,
+    "rent": 15721,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Bjelkes Allé 18, 5., 2200 København N",
+    "url": "https://kereby.dk/bolig/bjelkes-alle-18-5-2200-kobenhavn-n/"
   }
 }
