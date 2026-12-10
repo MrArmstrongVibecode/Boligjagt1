@@ -828,5 +828,15 @@
     "status": "reserveret",
     "title": "Bjelkes Allé 18, 5., 2200 København N",
     "url": "https://kereby.dk/bolig/"
+  },
+  "kereby:28914": {
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "notified": false,
+    "rent": 26428,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Jagtvej 183, 4. tv, 2100 København Ø",
+    "url": "https://kereby.dk/bolig/jagtvej-183-4-tv-2100-kobenhavn/"
   }
 }
