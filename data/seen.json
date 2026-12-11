@@ -414,6 +414,16 @@
     "title": "Østerbrogade 91, 3. tv.",
     "url": "https://cityapartment.dk/cityapartments/osterbrogade-91-3-tv/"
   },
+  "cityapartment:39605": {
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "notified": true,
+    "rent": 8100,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Lille Strandstræde 24, 2. th.",
+    "url": "https://cityapartment.dk/cityapartments/lille-strandstraede-24-2-th/"
+  },
   "kereby:27113": {
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-24",
