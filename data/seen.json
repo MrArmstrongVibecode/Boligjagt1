@@ -825,9 +825,9 @@
     "notified": false,
     "rent": 24990,
     "reserved_notified": false,
-    "status": "ledig",
+    "status": "reserveret",
     "title": "Strandboulevarden 61, 5. th, 2100 København Ø",
-    "url": "https://kereby.dk/bolig/strandboulevarden-61-5-th-2100-kobenhavn/"
+    "url": "https://kereby.dk/bolig/"
   },
   "kereby:28902": {
     "first_seen": "2026-12-10",
