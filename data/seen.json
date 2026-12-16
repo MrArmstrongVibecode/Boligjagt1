@@ -865,8 +865,8 @@
     "notified": true,
     "rent": 10304,
     "reserved_notified": false,
-    "status": "ledig",
+    "status": "reserveret",
     "title": "Amagerbrogade 238B, 4. th, 2300 København S",
-    "url": "https://kereby.dk/bolig/amagerbrogade-238b-4-th-2300-kobenhavn-s/"
+    "url": "https://kereby.dk/bolig/"
   }
 }
