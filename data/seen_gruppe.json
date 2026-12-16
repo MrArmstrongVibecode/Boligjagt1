@@ -776,5 +776,15 @@
     "status": "reserveret",
     "title": "Rodosvej 3, 1. th, 2300 København S",
     "url": "https://kereby.dk/bolig/"
+  },
+  "kereby:29066": {
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "notified": false,
+    "rent": 10304,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Amagerbrogade 238B, 4. th, 2300 København S",
+    "url": "https://kereby.dk/bolig/amagerbrogade-238b-4-th-2300-kobenhavn-s/"
   }
 }
