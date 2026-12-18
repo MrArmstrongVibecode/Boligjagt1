@@ -845,9 +845,9 @@
     "notified": false,
     "rent": 26428,
     "reserved_notified": false,
-    "status": "ledig",
+    "status": "reserveret",
     "title": "Jagtvej 183, 4. tv, 2100 København Ø",
-    "url": "https://kereby.dk/bolig/jagtvej-183-4-tv-2100-kobenhavn/"
+    "url": "https://kereby.dk/bolig/"
   },
   "kereby:28943": {
     "first_seen": "2026-12-14",
