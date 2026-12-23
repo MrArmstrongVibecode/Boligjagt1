@@ -786,5 +786,15 @@
     "status": "reserveret",
     "title": "Amagerbrogade 238B, 4. th, 2300 København S",
     "url": "https://kereby.dk/bolig/"
+  },
+  "kereby:29240": {
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "notified": true,
+    "rent": 26253,
+    "reserved_notified": false,
+    "status": "ledig",
+    "title": "Sankt Hans Torv 32, 4. tv, 2200 København N",
+    "url": "https://kereby.dk/bolig/sankt-hans-torv-32-4-tv-2200-kobenhavn-n/"
   }
 }
