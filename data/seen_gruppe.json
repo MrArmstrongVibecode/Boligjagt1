@@ -673,9 +673,9 @@
     "notified": false,
     "rent": 22050,
     "reserved_notified": false,
-    "status": "udlejet",
+    "status": "ledig",
     "title": "Drogdensgade 4, 5., 2300 København S",
-    "url": "https://kereby.dk/bolig/"
+    "url": "https://kereby.dk/bolig/drogdensgade-4-5-2300-kobenhavn-s/"
   },
   "kereby:28738": {
     "first_seen": "2026-11-20",
