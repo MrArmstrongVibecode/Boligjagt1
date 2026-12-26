@@ -5,6 +5,8 @@
   },
   "kereby": {
     "alerted": false,
-    "failures": 0
+    "error": "HTTP 406 fra https://kereby.dk/bolig/",
+    "failures": 1,
+    "since": "2026-12-26T15:18+00:00"
   }
 }
