@@ -793,8 +793,8 @@
     "notified": true,
     "rent": 26253,
     "reserved_notified": false,
-    "status": "ledig",
+    "status": "reserveret",
     "title": "Sankt Hans Torv 32, 4. tv, 2200 København N",
-    "url": "https://kereby.dk/bolig/sankt-hans-torv-32-4-tv-2200-kobenhavn-n/"
+    "url": "https://kereby.dk/bolig/"
   }
 }
